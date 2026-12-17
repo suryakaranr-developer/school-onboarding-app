@@ -1,0 +1,16 @@
+{
+  "name": "school-onboarding-app",
+  "version": "1.0.0",
+  "description": "Sample School Onboarding app (UI + REST API + Supabase) used as the system under test for the Agentic QA hackathon.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/selftest.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "license": "MIT"
+}

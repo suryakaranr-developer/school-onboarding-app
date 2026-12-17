@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onboard a school – Springfield School Portal</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page="onboarding">
+<header id="nav"></header>
+<main>
+<h1>Onboard a new school</h1>
+<div class="card">
+<form id="onboarding-form" novalidate>
+  <label for="schoolName">School name</label>
+  <input id="schoolName" name="schoolName" type="text">
+  <div class="field-error" id="err-schoolName" role="alert"></div>
+
+  <label for="city">City</label>
+  <input id="city" name="city" type="text">
+  <div class="field-error" id="err-city" role="alert"></div>
+
+  <label for="studentsCsv">Students CSV <span class="muted">(columns: studentId, name, grade · max 1 MB)</span></label>
+  <input id="studentsCsv" name="studentsCsv" type="file" accept=".csv,text/csv">
+  <div class="field-error" id="err-studentsCsv" role="alert"></div>
+
+  <button type="submit" class="primary" id="submit-btn">Onboard school</button>
+</form>
+</div>
+<div id="result" role="status" aria-live="polite"></div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

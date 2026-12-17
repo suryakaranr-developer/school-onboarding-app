@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: school-onboarding-app
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SUPABASE_URL
+        value: https://tenqabdqmafnjwrmnkbe.supabase.co
+      - key: SUPABASE_SERVICE_KEY
+        sync: false            # paste the service_role key in the Render dashboard
+      - key: SESSION_SECRET
+        generateValue: true

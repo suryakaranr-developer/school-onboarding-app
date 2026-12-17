@@ -1,0 +1,24 @@
+:root{--ink:#1d2433;--muted:#667085;--line:#e0e4ea;--bg:#f5f7fa;--brand:#0b7a5b;--bad:#b42318;--badbg:#fdecea;--ok:#067647;--okbg:#e7f6ee}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 28px;background:#fff;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;color:var(--brand);text-decoration:none}
+header nav{display:flex;align-items:center;gap:18px}header nav a{color:var(--ink);text-decoration:none}header nav a:hover{color:var(--brand)}
+.who{color:var(--muted);font-size:13px}
+main{max-width:860px;margin:28px auto;padding:0 20px}
+h1{margin:0 0 8px}.muted{color:var(--muted)}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}.card.narrow{max-width:400px;margin:40px auto}
+label{display:block;margin:14px 0 5px;font-weight:600}
+input[type=text],input[type=password]{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:7px;font:inherit}
+input[aria-invalid=true]{border-color:var(--bad)}
+input:focus{outline:2px solid #b5e3d3;border-color:var(--brand)}
+button{font:inherit;font-weight:600;padding:9px 16px;border-radius:7px;border:1px solid var(--line);background:#fff;cursor:pointer}
+button.primary{margin-top:18px;background:var(--brand);border-color:var(--brand);color:#fff}button:disabled{opacity:.6}
+.error,.field-error{color:var(--bad);font-size:13px;min-height:0}.field-error:empty,.error:empty{display:none}
+.banner{margin-top:16px;padding:12px 14px;border-radius:8px}.banner.ok{background:var(--okbg);color:var(--ok)}.banner.bad{background:var(--badbg);color:var(--bad)}
+.tiles{display:flex;gap:16px;margin-top:18px}
+.tile{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 24px;text-decoration:none;color:var(--ink);min-width:180px}
+.tile b{font-size:28px;color:var(--brand)}.tile[hidden]{display:none}
+table{width:100%;background:#fff;border:1px solid var(--line);border-radius:10px;border-collapse:collapse;margin-top:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+a{color:var(--brand)}

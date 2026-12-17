@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in – Springfield School Portal</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-page="login">
+<header id="nav"></header>
+<main>
+<div class="card narrow">
+  <h1>Sign in</h1>
+  <p class="muted">Springfield School Portal</p>
+  <form id="login-form" novalidate>
+    <label for="username">Username</label>
+    <input id="username" name="username" type="text" autocomplete="username">
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password">
+    <div id="login-error" class="error" role="alert"></div>
+    <button type="submit" class="primary">Sign in</button>
+  </form>
+</div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
